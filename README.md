@@ -28,3 +28,17 @@ Professionally, I've applied these skills to real engineering constraints, from 
 - **Open to:** full-time CFD and aerodynamics roles starting summer 2027
 
 ---
+
+### Projects
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=T4Lef5wr-eg">
+        <img src="https://img.youtube.com/vi/T4Lef5wr-eg/hqdefault.jpg" width="100%" alt="The Double Pendulum Fractal">
+      </a>
+      <br><b><a href="https://github.com/tjjones6/DoublePendulum">The Double Pendulum Fractal</a></b>
+      <br><sub>Simulating the chaotic double pendulum and mapping its sensitivity to initial conditions as a fractal</sub>
+    </td>
+  </tr>
+</table>
