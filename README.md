@@ -15,7 +15,11 @@
 
 ### About
 
-I'm an aerospace engineering graduate student with a background in applied mathematics. I like taking a simulation all the way from mesh to validated result, and building the numerical tools behind it.
+I’m Tyler Jones, a graduate student at the University of Wisconsin with a B.S. in Applied Mathematics, Engineering, and Physics (B.S. AMEP) and currently pursuing an M.S. in Engineering Mechanics: Aerospace Engineering. I’m interested in thermal and fluid sciences, computational methods, and mechanical design, with a focus on problems where modeling, programming, and physics intersect. <br>
+
+A lot of my work centers on computational fluid dynamics (CFD). I build and validate solvers (particularly finite difference and finite volume methods, projection methods for incompressible flow) and use open-source industry tools such as OpenFOAM and ParaView alongside Python/C++ for analysis, automation, and post-processing. I enjoy using algorithms to transform governing equations into simple(ish) programs by employing numerical schemes, verifying convergence, and building repeatable workflows that yield beautiful and reliable engineering-driven results. <br>
+
+Professionally, I've applied these skills to real engineering constraints, from designing industrial airflow systems in OpenFOAM at IVI Inc. to benchmarking Cradle scFLOW on the AIAA High-Lift Prediction Workshop 6 (HLPW6) CRM-HL case as a CFD intern at Cadence Design Systems. I'm most motivated by projects that blend technical rigor with a bit of creativity: using simulation not just to "get an answer," but to understand the physics, validate the results, and tell a compelling technical story.
 
 - **Now:** M.S. Engineering Mechanics (Aerospace), UW–Madison, graduating May 2027
 - **Previously:** CFD intern at **Cadence Design Systems**. I benchmarked Cradle scFLOW on the AIAA HLPW6 CRM-HL high-lift case (36 RANS runs, 25M–100M+ cells, on HPC). Before that, I built an OpenFOAM pipeline for industrial airflow design at **IVI Inc.**
