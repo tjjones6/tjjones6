@@ -15,7 +15,7 @@
 
 ### About
 
-I'm an aerospace grad student and CFD engineer with a background in applied math. I like taking a simulation all the way from mesh to validated result, and building the numerical tools behind it.
+I'm an aerospace engineering graduate student with a background in applied mathematics. I like taking a simulation all the way from mesh to validated result, and building the numerical tools behind it.
 
 - **Now:** M.S. Engineering Mechanics (Aerospace), UW–Madison, graduating May 2027
 - **Previously:** CFD intern at **Cadence Design Systems**. I benchmarked Cradle scFLOW on the AIAA HLPW6 CRM-HL high-lift case (36 RANS runs, 25M–100M+ cells, on HPC). Before that, I built an OpenFOAM pipeline for industrial airflow design at **IVI Inc.**
