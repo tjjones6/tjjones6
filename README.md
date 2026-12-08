@@ -1,7 +1,7 @@
 <h1 align="center">Tyler Jones</h1>
 
 <p align="center">
-  <b>M.S. Engineering Mechanics: Aerospace Engineering @ UW–Madison</b> &nbsp;·&nbsp; CFD &amp; Computational Methods
+  <b>M.S. Engineering Mechanics: Aerospace Engineering @ UW–Madison</b> &nbsp;·&nbsp; Fluid & Thermal Sciences &amp; Computational Methods
 </p>
 
 <p align="center">
