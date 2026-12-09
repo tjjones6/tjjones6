@@ -35,7 +35,7 @@ Professionally, I've applied these skills to real engineering constraints, from 
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/tjjones6/ssam-gen5-cfd">
-        <img src="https://raw.githubusercontent.com/tjjones6/ssam-gen5-cfd/main/postprocessing/figures/blenderRenders/geometry_realistic_iso.png" width="100%" alt="SSAM-Gen5 CFD">
+        <img src="https://raw.githubusercontent.com/tjjones6/ssam-gen5-cfd/main/postprocessing/figures/blenderRenders/qiso_medium_a25_q10_iso.png" width="100%" alt="SSAM-Gen5 CFD">
       </a>
       <br><b><a href="https://github.com/tjjones6/ssam-gen5-cfd">SSAM-Gen5 Fighter CFD</a> <sub>(in progress)</sub></b>
       <br><sub>Reproducing the SSAM-Gen5 generic fighter study, comparing OpenFOAM and Cradle scFLOW meshing and solvers</sub>
@@ -56,7 +56,5 @@ Professionally, I've applied these skills to real engineering constraints, from 
       <br><sub>Simulating the chaotic double pendulum and mapping its sensitivity to initial conditions as a fractal</sub>
     </td>
   <tr>
-
-    <td></td>
   </tr>
 </table>
